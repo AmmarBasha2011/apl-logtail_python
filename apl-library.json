@@ -1,20 +1,20 @@
 {
-  "name": "logtail_python",
-  "package": "logtail-python",
-  "version": "1.0.0",
-  "title": "مكتبة logtail_python — مكتبة logtail للغة APL للغة APL",
-  "description": "مكتبة logtail للغة APL. كلمات عربية للغة APL تلف حزمة logtail.",
-  "entry": "logtail_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "logtail-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "logtail_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-logtail_python"
+ "name": "logtail_python",
+ "package": "logtail-python",
+ "version": "1.0.0",
+ "title": "مكتبة logtail_python للغة APL",
+ "description": "مكتبة logtail للغة APL. كلمات عربية للغة APL تلف حزمة logtail.",
+ "entry": "logtail_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "logtail-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "logtail_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-logtail_python"
 }
