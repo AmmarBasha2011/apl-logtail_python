@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة logtail_python للغة APL
 
 مكتبة logtail للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logtail`.
